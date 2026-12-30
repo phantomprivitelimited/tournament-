@@ -34,17 +34,17 @@ export const MediaPartnerView: React.FC<MediaPartnerViewProps> = ({
             </h1>
 
             <p className="text-sm sm:text-base text-neutral-300 max-w-2xl leading-relaxed">
-              SK Solo G is the primary official broadcast partner for Headsteel Season 3. Catch live multi-perspective casting, player interviews, heart-pounding clutch moments, and post-match breakdowns directly on their official channels.
+              SK Solo G is the primary official broadcast partner for Headsteel Season 1 (<a href="https://www.youtube.com/@sk_solo_g" target="_blank" rel="noreferrer" className="text-purple-300 underline font-bold">youtube.com/@sk_solo_g</a>). Catch live multi-perspective casting, player interviews, and clutch moments.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
-                href="https://youtube.com"
+                href="https://www.youtube.com/@sk_solo_g"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3.5 rounded-2xl bg-red-600 hover:bg-red-500 text-white font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2.5 shadow-lg shadow-red-950/50"
               >
-                <Youtube className="w-4 h-4" /> YouTube Channel
+                <Youtube className="w-4 h-4" /> YouTube (@sk_solo_g)
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
 
@@ -69,8 +69,8 @@ export const MediaPartnerView: React.FC<MediaPartnerViewProps> = ({
 
           {/* Right Preview Card */}
           <div className="lg:col-span-4 bg-neutral-950/80 p-6 rounded-2xl border border-purple-500/30 text-center space-y-4 shadow-xl">
-            <div className="w-20 h-20 rounded-2xl bg-purple-600/20 border border-purple-500/50 flex items-center justify-center mx-auto text-purple-400 text-2xl font-black font-mono">
-              SK
+            <div className="w-24 h-24 rounded-2xl overflow-hidden border-2 border-purple-500/50 mx-auto shadow-lg">
+              <img src="/assets/aistudio/image_ffa653c7.png" alt="SK Solo G" className="w-full h-full object-cover" />
             </div>
             <div>
               <h3 className="text-lg font-bold text-white">SK Solo G Official</h3>

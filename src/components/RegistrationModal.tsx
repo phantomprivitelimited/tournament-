@@ -43,6 +43,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
 
   // Solo states
   const [soloExperience, setSoloExperience] = useState('');
+  const [imageUrl, setImageUrl] = useState('');
 
   const [successMessage, setSuccessMessage] = useState(false);
 
@@ -85,6 +86,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
       subscriberCount: tab === 'media' ? subscriberCount : undefined,
       experience: tab === 'solo' ? soloExperience : tab === 'media' ? experience : undefined,
       contactEmail,
+      imageUrl: imageUrl.trim() !== '' ? imageUrl : currentUser.avatar,
       submissionDate: new Date().toISOString().replace('T', ' ').substring(0, 16),
     };
 
@@ -255,6 +257,19 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
                     className="w-full bg-neutral-900 border border-neutral-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500"
                   />
                 </div>
+              </div>
+
+              <div>
+                <label className="block text-xs font-semibold text-neutral-300 mb-1.5 uppercase tracking-wide">
+                  Profile Image / Group Photo / Banner URL (Optional)
+                </label>
+                <input
+                  type="url"
+                  value={imageUrl}
+                  onChange={e => setImageUrl(e.target.value)}
+                  placeholder="https://images.unsplash.com/... or paste image URL"
+                  className="w-full bg-neutral-900 border border-neutral-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500"
+                />
               </div>
 
               {/* Team specific fields */}

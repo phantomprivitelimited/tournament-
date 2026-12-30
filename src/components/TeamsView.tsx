@@ -161,34 +161,45 @@ export const TeamsView: React.FC<TeamsViewProps> = ({
                 </div>
 
                 {/* Main Heading */}
-                {reg.type === 'team' ? (
+                <div className="flex items-center gap-4 mb-4">
+                  {reg.imageUrl && (
+                    <img
+                      src={reg.imageUrl}
+                      alt=""
+                      className="w-14 h-14 rounded-2xl object-cover border border-emerald-500/40 shadow-md shrink-0"
+                    />
+                  )}
                   <div>
-                    <h3 className="text-xl font-black text-white font-mono mb-1">
-                      {reg.teamName}
-                    </h3>
-                    <p className="text-xs text-emerald-400 font-medium">
-                      Captain: {reg.captainIgn} ({reg.captainDiscord})
-                    </p>
+                    {reg.type === 'team' ? (
+                      <>
+                        <h3 className="text-xl font-black text-white font-mono mb-0.5">
+                          {reg.teamName}
+                        </h3>
+                        <p className="text-xs text-emerald-400 font-medium">
+                          Captain: {reg.captainIgn} ({reg.captainDiscord})
+                        </p>
+                      </>
+                    ) : reg.type === 'media' ? (
+                      <>
+                        <h3 className="text-xl font-black text-purple-300 font-mono mb-0.5">
+                          {reg.mediaChannelName}
+                        </h3>
+                        <p className="text-xs text-neutral-400 font-medium">
+                          Representative: {reg.captainIgn}
+                        </p>
+                      </>
+                    ) : (
+                      <>
+                        <h3 className="text-xl font-black text-white font-mono mb-0.5">
+                          {reg.captainIgn}
+                        </h3>
+                        <p className="text-xs text-blue-400 font-medium">
+                          Solo Contender • {reg.captainDiscord}
+                        </p>
+                      </>
+                    )}
                   </div>
-                ) : reg.type === 'media' ? (
-                  <div>
-                    <h3 className="text-xl font-black text-purple-300 font-mono mb-1">
-                      {reg.mediaChannelName}
-                    </h3>
-                    <p className="text-xs text-neutral-400 font-medium">
-                      Representative: {reg.captainIgn}
-                    </p>
-                  </div>
-                ) : (
-                  <div>
-                    <h3 className="text-xl font-black text-white font-mono mb-1">
-                      {reg.captainIgn}
-                    </h3>
-                    <p className="text-xs text-blue-400 font-medium">
-                      Solo Contender • {reg.captainDiscord}
-                    </p>
-                  </div>
-                )}
+                </div>
 
                 {/* Details / Members */}
                 <div className="mt-5 space-y-3">

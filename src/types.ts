@@ -18,6 +18,8 @@ export interface Registration {
   contactEmail: string;
   submissionDate: string;
   adminNotes?: string;
+  imageUrl?: string;
+  bannerUrl?: string;
 }
 
 export interface UserProfile {

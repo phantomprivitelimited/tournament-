@@ -22,7 +22,7 @@ export const MEDIA_USER: UserProfile = {
   id: 'usr_media_sk_01',
   username: 'SK Solo G',
   discordId: 'SKSoloG#9999',
-  avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+  avatar: '/assets/aistudio/image_ffa653c7.png',
   role: 'media',
   email: 'sksolog@media.gg',
 };
@@ -37,12 +37,13 @@ export const INITIAL_REGISTRATIONS: Registration[] = [
     captainDiscord: 'SKSoloG#9999',
     region: 'Global / ASIA',
     mediaChannelName: 'SK Solo G Official',
-    mediaChannelLink: 'https://youtube.com/@sksolog',
+    mediaChannelLink: 'https://www.youtube.com/@sk_solo_g',
     subscriberCount: '150K+ Subs',
-    experience: 'Official Media Partner for Headsteel Season 1 & 2. Live streaming finals and interviews.',
+    experience: 'Official Media Partner for Headsteel Season 1. Live streaming finals and interviews.',
     contactEmail: 'sksolog@media.gg',
     submissionDate: '2026-12-15 14:20',
     adminNotes: 'Key Media Partner. Priority access granted.',
+    imageUrl: '/assets/aistudio/image_ffa653c7.png',
   },
   {
     id: 'reg_002',
@@ -124,7 +125,7 @@ export const INITIAL_REGISTRATIONS: Registration[] = [
 export const INITIAL_ANNOUNCEMENTS: Announcement[] = [
   {
     id: 'ann_1',
-    title: 'Headsteel Season 3 Announced! $10,000 Prize Pool',
+    title: 'Headsteel Season 1 Announced! $10,000 Prize Pool',
     content: 'Applications are now open for teams and solo players. Secure your spot before slots fill up!',
     date: 'Dec 28, 2026',
     tag: 'info',
@@ -132,7 +133,7 @@ export const INITIAL_ANNOUNCEMENTS: Announcement[] = [
   {
     id: 'ann_2',
     title: 'Media Partner Spotlight: SK Solo G',
-    content: 'We are thrilled to welcome SK Solo G as our Official Media Partner for Headsteel 2026! Catch exclusive livestreams and backstage coverage.',
+    content: 'We are thrilled to welcome SK Solo G as our Official Media Partner for Headsteel Season 1! Catch exclusive livestreams on https://www.youtube.com/@sk_solo_g.',
     date: 'Dec 26, 2026',
     tag: 'update',
   },
