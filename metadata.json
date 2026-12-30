@@ -1,0 +1,6 @@
+{
+  "name": "Headsteel Minecraft Tournament",
+  "description": "Official application and team registration portal for the Minecraft Headsteel event featuring Solo/Team registration, Media Partner SK Solo G, and Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
